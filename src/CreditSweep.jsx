@@ -277,7 +277,7 @@ function KPI({ icon, label, value, sub, color = C.accent }) {
           <div style={{ color, fontWeight: 900, fontSize: 26 }}>{value}</div>
           {sub && <div style={{ color: C.muted, fontSize: 11, marginTop: 4 }}>{sub}</div>}
         </div>
-        <span style={{ fontSize: 24 }}>{icon}</div>
+        <span style={{ fontSize: 24 }}>{icon}</span>
       </div>
     </Card>
   );
@@ -675,7 +675,7 @@ function CustomerDashboard({ order, customer, onNew }) {
   const [expanded, setEx] = useState(null);
   return (
     <div>
-      <div style={{ `linear-gradient(135deg,${C.navy},${C.navyDark})`, borderRadius: 14, padding: "22px 26px", marginBottom: 22, border: "1px solid #4338ca44" }}>
+      <div style={{ background: `linear-gradient(135deg,${C.navy},${C.navyDark})`, borderRadius: 14, padding: "22px 26px", marginBottom: 22, border: "1px solid #4338ca44" }}>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start" }}>
           <div>
             <div style={{ color: C.navy, fontSize: 11, fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.08em", marginBottom: 3 }}>Welcome back</div>
